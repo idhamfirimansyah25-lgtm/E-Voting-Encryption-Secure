@@ -164,11 +164,25 @@
 </style>
 
 <div class="audit-canvas-wrapper row justify-content-center">
+
     <div class="col-lg-6 col-md-8">
+                    <div class="mb-3">
+            <a href="{{ route('tokens.index') }}"
+                class="text-decoration-none small text-muted d-inline-flex align-items-center gap-1 mb-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12" />
+                    <polyline points="12 19 5 12 12 5" />
+                </svg>
+                Kembali Manajemen Token
+            </a>
+        </div>
         
         <!-- Main Audit Card Component -->
         <div class="card quantum-audit-card border-0">
+            
             <div class="card-body p-0" style="padding: 2.75rem 2.5rem !important;">
+                
                 
                 <!-- Section Header Visual Integration -->
                 <div class="d-flex align-items-center gap-3.5 mb-4 pb-2" style="gap: 1rem;">
@@ -256,12 +270,6 @@
                 </div>
 
                 <!-- Footer Action Controller Node -->
-                <div class="d-flex align-items-center justify-content-start border-top pt-4" style="border-color: rgba(0, 0, 0, 0.06) !important;">
-                    <a href="{{ route('tokens.index') }}" class="btn-supreme-back">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-                        Kembali ke Manajemen Token
-                    </a>
-                </div>
 
             </div>
         </div>

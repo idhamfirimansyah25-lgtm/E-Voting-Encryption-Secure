@@ -57,6 +57,7 @@
                 </div>
 
                 <div class="d-flex justify-content-end gap-2 mt-4 pt-3 border-top">
+                    <a href="{{ route('voters.index') }}" class="btn btn-light px-4 fw-semibold text-secondary">Kembali</a>
                     <a href="{{ route('voters.edit', $voter->id) }}" class="btn btn-outline-primary px-4 fw-semibold">
                         Ubah Data Akun
                     </a>

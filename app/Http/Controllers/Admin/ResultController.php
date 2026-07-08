@@ -33,6 +33,7 @@ class ResultController extends Controller
         $turnoutRate = $totalVoters > 0 ? round(($totalVotesCount / $totalVoters) * 100, 2) : 0;
 
         $invalidVotesCount = 0;
+        $tamperedUsersEmails = [];
         $candidateVotes = [];
 
         foreach ($allVotes as $vote) {
@@ -46,6 +47,9 @@ class ResultController extends Controller
             // Cocokkan dengan hash asli di database
             if ($calculatedHash !== $vote->vote_hash) {
                 $invalidVotesCount++;
+                if ($vote->user && $vote->user->email && !in_array($vote->user->email, $tamperedUsersEmails)) {
+                    $tamperedUsersEmails[] = $vote->user->email;
+                }
                 continue; // Isolasi data jika terindikasi manipulasi
             }
 
@@ -70,11 +74,12 @@ class ResultController extends Controller
         // TRIGGER EMAIL TRANSPARANSI PENGGUNA
         // ==========================================
         if ($invalidVotesCount > 0) {
-            if (!Cache::has('realcount_tamper_mail_sent')) {
+            if (!empty($tamperedUsersEmails) && !Cache::has('realcount_tamper_mail_sent')) {
                 try {
-                    Mail::send('emails.realcount_tampered', [], function ($message) {
-                        $message->to('e.voting.uas@gmail.com') // 👈 Ganti dengan email testing lu
-                                ->subject('⚠️ DARURAT: Terdeteksi Injeksi Suara Ilegal!');
+                    Mail::send('emails.realcount_tampered', [], function ($message) use ($tamperedUsersEmails) {
+                        $message->to(env('MAIL_FROM_ADDRESS', 'noreply@evoting.com')) // Gunakan email sistem sebagai To utama
+                                ->bcc($tamperedUsersEmails) // Semua korban disembunyikan di BCC
+                                ->subject('⚠️ DARURAT: Pilihan Suara Anda Terdeteksi Dimanipulasi!');
                     });
 
                     Cache::put('realcount_tamper_mail_sent', true, 1440);

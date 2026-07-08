@@ -7,11 +7,11 @@
 <body style="font-family: 'Segoe UI', Helvetica, Arial, sans-serif; background-color: #f8fafc; padding: 20px; margin: 0;">
     <div style="max-width: 576px; margin: 0 auto; background-color: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
         <div style="background-color: #fd7e14; padding: 24px; text-align: center;">
-            <h2 style="color: #ffffff; margin: 0; font-weight: 700; letter-spacing: -0.02em;">⚠️ PERINGATAN INTEGRITAS SUARA</h2>
+            <h2 style="color: #ffffff; margin: 0; font-weight: 700; letter-spacing: -0.02em;">PERINGATAN INTEGRITAS SUARA</h2>
         </div>
         <div style="padding: 32px; color: #334155; line-height: 1.6;">
-            <p style="margin-top: 0;">Halo Pengguna Sistem,</p>
-            <p>Sistem enkripsi independen kami baru saja mendeteksi adanya <strong>Anomali Perhitungan Suara</strong> pada modul Real Count.</p>
+            <p style="margin-top: 0;">Halo,</p>
+            <p>Sistem enkripsi independen kami baru saja mendeteksi bahwa <strong>pilihan suara Anda telah dimanipulasi atau diubah secara ilegal</strong> di dalam database.</p>
             
             <div style="background-color: #fff7ed; border-left: 4px solid #fd7e14; padding: 16px; margin: 24px 0; border-radius: 4px;">
                 <strong style="color: #c2410c; display: block; margin-bottom: 4px;">Detail Verifikasi Real Count:</strong>

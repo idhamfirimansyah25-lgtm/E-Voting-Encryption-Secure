@@ -38,7 +38,7 @@ class TokenController extends Controller
         // 1. Generate token e-voting
         $votingToken = $this->tokenService->generate($user);
 
-        // 2. Kirim email via Resend (HTTP API port 443, anti-block ISP)
+
         try {
             Mail::to($user->email)->send(new VotingTokenMail($user, $votingToken->token));
 

@@ -10,7 +10,7 @@
     <div style="max-width: 576px; margin: 40px auto; background-color: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
         
         <div style="background-color: #0f172a; padding: 24px; text-align: center;">
-            <h2 style="color: #ffffff; margin: 0; font-weight: 700; letter-spacing: 0.05em; font-size: 16px;">⚡ E-VOTING PLATFORM</h2>
+            <h2 style="color: #ffffff; margin: 0; font-weight: 700; letter-spacing: 0.05em; font-size: 16px;">E-VOTING PLATFORM</h2>
         </div>
         
         <div style="padding: 32px; color: #334155; line-height: 1.6;">
@@ -32,7 +32,7 @@
 
             <div style="background-color: #fff7ed; border-left: 4px solid #ea580c; padding: 16px; margin: 24px 0; border-radius: 4px;">
                 <strong style="color: #9a3412; display: block; margin-bottom: 4px; font-size: 14px;">
-                    ⚠️ Pemberitahuan Keamanan:
+                    Pemberitahuan Keamanan:
                 </strong>
                 <span style="font-size: 14px; color: #7c2d12;">
                     Jangan bagikan kode token ini kepada siapa pun, termasuk panitia penyelenggara. Token ini bersifat rahasia dan hanya dapat digunakan satu kali.
